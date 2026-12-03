@@ -6,5 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Note extends Model
 {
-    //
+    protected $fillable = ['title', 'description', 'done', 'deadline', 'author'];
+
+    protected $hidden = ['created_at', 'updated_at'];
+
+    protected $casts = [
+        'done' => 'boolean',
+        'deadline' => 'date',
+    ];
 }

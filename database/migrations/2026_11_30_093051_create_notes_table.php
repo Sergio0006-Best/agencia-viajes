@@ -17,6 +17,7 @@ return new class extends Migration
             $table->text('description');
             $table->boolean('done')->default(false);
             $table->timestamps();
+            $table->date('deadLine')->nullable();
         });
     }
 
